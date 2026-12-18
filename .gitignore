@@ -1,0 +1,28 @@
+
+# Maven generated files
+target/
+
+# Java compiled files
+*.class
+*.log
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Uploaded photos (keep folder, ignore uploaded files)
+uploads/*
+!uploads/.gitkeep
+
+# Environment variables and secrets
+.env
+.env.*
+application-local.properties
+
+# Temporary files
+*.tmp
+*.bak
